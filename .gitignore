@@ -1,0 +1,17 @@
+# Third-party tools and downloads (large, not ours): see scripts/get_model.sh
+tools/
+# Generated files
+output/
+run/
+__pycache__/
+.venv/
+.claude/
+.DS_Store
+# Sheet music is copyrighted / personal; never commit it
+*.pdf
+*.png
+!assets/*.png
+scores/
+# Your own piece list and voice recordings stay on your Mac
+pieces.json
+voice/

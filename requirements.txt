@@ -1,0 +1,5 @@
+numpy
+sounddevice
+vosk
+pyobjc-core
+pyobjc-framework-Cocoa

@@ -1,0 +1,13 @@
+{
+  "pdf_dir": "scores/mutopia",
+  "turn_lead_quarters": 3.0,
+  "pieces": {
+    "nocturne": {
+      "pdf": "nocturne_in_e_minor-let.pdf",
+      "notes": "scores/mutopia/nocturne_in_e_minor.mid",
+      "omr": "scores/mutopia/nocturne_in_e_minor.mid",
+      "page_starts": [1, 16, 34, 47],
+      "measure_quarters": 4
+    }
+  }
+}
